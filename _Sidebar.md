@@ -1,4 +1,4 @@
-# [Home](wiki/Home)
+# [[Home]]
 
 <details>
 <summary>
@@ -7,6 +7,6 @@
 
 </summary>
 
-[`TimeSO`](wiki/TimeSO)
+[[TimeSO|`TimeSO`|
 
 </details>
