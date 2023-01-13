@@ -7,6 +7,6 @@
 
 </summary>
 
-[[TimeSO|`TimeSO`|
+[[TimeSO]]
 
 </details>
