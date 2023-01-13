@@ -3,7 +3,7 @@
 <details>
 <summary>
 
-# [ScriptableObjects](wiki/ScriptableObjects)
+# [[ScriptableObjects]]
 
 </summary>
 
