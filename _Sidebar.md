@@ -1,12 +1,12 @@
-# [Home](Home)
+# [Home](wiki/Home)
 
 <details>
 <summary>
 
-# [ScriptableObjects](ScriptableObjects)
+# [ScriptableObjects](wiki/ScriptableObjects)
 
 </summary>
 
-[`TimeSO`](TimeSO)
+[`TimeSO`](wiki/TimeSO)
 
 </details>
