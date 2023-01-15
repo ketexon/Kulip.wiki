@@ -1,12 +1,10 @@
-# Installation
-
-## Unity Package Manager UPM (Recommended)
+# Unity Package Manager UPM (Recommended)
 
 (TBA when released)
 
-## From Git
+# From Git
 
-### Through Unity
+## Through Unity
 
 1. In Unity, open `Window->Package Manager`
 2. Click the plus icon in the top left corner, and click `Add package from git URL...`
@@ -15,7 +13,7 @@
 
 3. Type in `https://github.com/ketexon/Kulip`
 
-### Manually
+## Manually
 
 Cloning the repo either into the `/Assets` or `/Packages` folder should also work. (Note, for the packages folder, it must be renamed to 
 
