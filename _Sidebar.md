@@ -1,5 +1,7 @@
 # [[Home]]
 
+# [[Installation]]
+
 <details>
 <summary>
 
